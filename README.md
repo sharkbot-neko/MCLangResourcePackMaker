@@ -1,0 +1,2 @@
+# MCLangResourcePackMaker
+MinecraftModを日本語対応させるリソースパックを作成するツール
